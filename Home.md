@@ -13,7 +13,7 @@
 | [브랜치 전략](./브랜치-전략) | main/develop/feature/hotfix 브랜치 운영 규칙 |
 | [커밋 메시지 규칙](./커밋-메시지-규칙) | Conventional Commits + Gitmoji 스타일 가이드 |
 | [버전 관리 전략](./버전-관리-전략) | 시멘틱 버저닝(SemVer)과 태그 네이밍 규칙 |
-| 코드 스타일 자동화 설정 [작성 예정] | Prettier, ESLint, Spotless, Checkstyle, Git Hooks 설정 |
+| [코드 스타일 자동화 설정](./코드-스타일-자동화-설정) | Prettier, ESLint, Spotless, Checkstyle, Git Hooks 설정 |
 | [API 문서](./API-문서) | Spring Boot + JPA 기반 REST API 명세 |
 | 기능별 상세 설계 [작성 예정] | 매칭 참여, 매칭 취소, 관리자 기능 등 세부 설계 |
 | [이슈 템플릿 가이드](./이슈-템플릿-가이드) | 기능 요청, 버그 리포트, 문서 개선, 일반 작업 템플릿 설명 |
